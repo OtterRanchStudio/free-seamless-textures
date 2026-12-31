@@ -1,0 +1,38 @@
+FREE SAMPLE PACK LICENSE
+Otter Ranch Studio - Free Seamless Texture Sample Pack (6 textures)
+Copyright (c) 2026 Otter Ranch Studio.
+
+These 6 sample textures are free to use. By downloading them you agree to this license.
+
+YOU MAY
+- Use the textures in personal projects.
+- Use the textures in commercial projects, including client work, websites, apps,
+  games, social media, presentations, printed products, packaging and marketing.
+- Modify, recolor, crop, resize and combine the textures with your own work.
+- Sell finished end products (physical or digital) that incorporate the textures
+  as part of a larger design, for example a book cover, packaging, a website
+  background or a game.
+- Use the textures without attribution. Credit to "Otter Ranch Studio" is
+  appreciated but not required.
+
+YOU MAY NOT
+- Resell, redistribute, share, sublicense or give away the texture files
+  themselves, on their own or as part of another asset pack, texture library,
+  template bundle, stock collection or freebie site.
+- Claim the textures as your own work, or register them as a trademark.
+- Use the textures in products whose main value is the texture file itself
+  (for example reselling them as prints, patterns for resale, or print-on-demand
+  designs where the texture is essentially the whole design).
+- Use the textures to train, fine-tune or evaluate machine-learning or
+  generative AI models, or include them in datasets for that purpose.
+
+The textures are provided "as is", without warranty of any kind.
+
+The full paid packs these samples come from have their own license terms, shown
+on each MasterBundles product page.
+
+Creation disclosure: Designed and generated procedurally with original Python
+imaging code written by an AI assistant for Otter Ranch Studio. No generative AI
+image models, third-party clipart or copyrighted material were used.
+
+Contact: Otter Ranch Studio - https://masterbundles.com/vendor/otterranchstudio/
